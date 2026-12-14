@@ -1,0 +1,167 @@
+121 St. George Street | IR
+123 Edward Street | ED
+123 St. George Street | WA
+162 St. George Street | CO
+215 Huron Street | HU
+229 College Street | CZ
+254-256 McCaul Street | RM
+255 Beverley Street | BY
+263 McCaul Street | OA
+30 Charles Street West | C1
+35 Charles Street West | C2
+370 Huron Street | CA
+371 Bloor Street West | FE
+39A Queen's Park Crescent East | ML
+40 Sussex Avenue | SX
+455 Spadina Avenue | TT
+665 Spadina Avenue | XG
+700 University Avenue | UY
+703 Spadina Avenue | IA
+720 Spadina Avenue | FA
+88 College Street | ZC
+90 Wellesley Street West | JP
+Aerospace Building | AS
+Anthropology Building | AP
+Astronomy & Astrophysics Building | AB
+Athletic Centre (Warren Stevens Building) | WS
+Back Campus Fields | BK
+Bahen Centre for Information Technology | BA
+Bancroft Building | BF
+Banting Institute | BI
+Borden Building North | NB
+Borden Building South | SB
+C. David Naylor Building | NL
+Canadiana Gallery | CG
+Central Steam Plant | ST
+Chestnut Residence & Conference Centre | CN
+Clara Benson Building | BN
+Claude T. Bissell Building | BL
+Communications House | CX
+Convocation Hall | CH
+Cumberland House | CU
+D.L. Pratt Building | PT
+Daniels Building | DA
+Dentistry Building | DN
+Donnelly Centre for Cellular & Biomolecular Research | DC
+Dr. Eric Jackman Institute of Child Study | WR
+Early Learning Centre | ER
+Earth Sciences Centre | ES
+Edward Johnson Building | EJ
+Electrometallurgy Lab | EL
+Engineering Annex | EA
+Exam Centre | EX
+Factor-Inwentash Faculty of Social Work | SK
+Falconer Hall | FH
+Fasken Building | LG
+Fields Institute for Research in Mathematical Sciences | FI
+FitzGerald Building | FG
+Gage Building | GA
+Galbraith Building | GB
+Goldring Centre for High Performance Sport | GO
+Graduate House | GD
+Hart House | HH
+Haultain Building | HA
+Health Sciences Building | HS
+J. Robert S. Prichard Alumni House | DR
+Jackman Humanities Building | JH
+Jackman Law Building & Flavelle House | LW
+Koffler House | KP
+Koffler Student Centre | KS
+Lash Miller Chemical Laboratories | LM
+Lassonde Mining Building | MB
+Leslie Dan Pharmacy Building | PB
+Louis B. Stewart Observatory | SO
+Luella Massey Studio Theatre | GM
+Macdonald-Mowat House | MM
+MaRS Centre West Tower | M2
+Max Gluskin House | GE
+McLennan Physical Laboratories | MP
+McMurrich Building | MR
+Mechanical Engineering Building | MC
+Medical Sciences Building | MS
+Munk School of Global Affairs & Public Policy (The Observatory) | MK
+Myhal Centre for Engineering Innovation & Entrepreneurship | MY
+Nona Macdonald Visitors Centre | VI
+Ontario Institute for Studies in Education | OI
+Physical Geography Building | PG
+Ramsay Wright Laboratories | RW
+Rehabilitation Sciences Building | RU
+Robarts Library | RL
+Rosebrugh Building | RS
+Rotman Commerce | WO
+Rotman School of Management | RT
+Sandford Fleming Building | SF
+School of Continuing Studies | CS
+School of Graduate Studies | GS
+Sidney Smith Hall | SS
+Sigmund Samuel Library Building | SM
+Simcoe Hall | SI
+Soldiers' Tower | TR
+St. Volodymyr Institute | VO
+Stewart Building | EP
+Strategic Enrolment Management | AD
+Student Commons | SU
+Sussex Court | SC
+The Faculty Club | FC
+Thomas Fisher Rare Book Library | RB
+U of T Graduate Students' Union | GU
+Varsity Centre & Arena | VA
+Varsity Pavilion | VP
+Wallberg Memorial Building | WB
+Innis College | IN
+Innis Residence | IS
+New College III Residences | NR
+Wetmore Hall | WE
+Wilson Hall | WI
+59 Queen's Park Crescent East | PI
+Brennan Hall | BR
+Carr Hall | CR
+Elmsley Hall | EH
+Fisher House | FS
+Founders House | BH
+Gilson House | GH
+John M. Kelly Library | KL
+Loretto College | LC
+McCorkell House | MZ
+More House | MH
+Muzzo Family Alumni Hall | AH
+Odette (Louis) Hall | OH
+Phelan House | PH
+Sheptytsky House | SH
+Sorbara Hall | SR
+St. Basil's Church | BS
+Sullivan House | SV
+Teefy Hall | TF
+George Ignatieff Theatre | GI
+Gerald Larkin Building | LA
+John W. Graham Library & Munk School | MU
+St. Hilda's College | HI
+Trinity College & Residence | TC
+Morrison Hall | MO
+Sir Daniel Wilson Residence | SD
+University College Union | UP
+University College | UC
+Whitney Hall | WT
+65 Charles Street West | LH
+Annesley Hall | AN
+Birge-Carnegie Library | BC
+Burwash Hall | BW
+Burwash Hall, Lower Houses | LB
+Burwash Hall, Upper Houses | UB
+E.J. Pratt Library | PR
+Emmanuel College | EM
+Goldring Student Centre | GC
+Isabel Bader Theatre | BT
+Lillian Massey Building | LI
+Margaret Addison Hall | MG
+Northrop Frye Hall | NF
+Rowell Jackman Hall | RJ
+Stephenson House | SN
+Victoria College Building | VC
+Woodsworth College | WW
+Woodsworth Residence | WO
+Knox College | KX
+Massey College | MA
+Regis College | RG
+Toronto School of Theology | TH
+Wycliffe College | WY
