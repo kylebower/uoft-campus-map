@@ -9,13 +9,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light;
---bg:#ffffff;--ink:#14213d;--mute:#566079;
---navy:#1e3765;--bld:#1e3765;--bldtxt:#fff;
---land:#f4f2ec;--ctx:#dcd9d1;--ctxline:#c9c5bb;
---uni:#b9c6de;--new:#f2b705;--green:#d5e6c8;--campus:#ebeef5;
---road:#ffffff;--roadedge:#cfcabf;--path:#bdb7aa;
---line:#e2e5ec;--sel:#00a1e0}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1a2e);--ink:light-dark(#14213d,#e8edf6);--mute:light-dark(#566079,#9aa6bd);
+--navy:#1e3765;--bld:light-dark(#1e3765,#6f93d6);--bldtxt:light-dark(#fff,#0f1a2e);
+--land:light-dark(#f4f2ec,#16223a);--ctx:light-dark(#dcd9d1,#263450);--ctxline:light-dark(#c9c5bb,#31415f);
+--uni:light-dark(#b9c6de,#3a4d74);--new:#f2b705;--green:light-dark(#d5e6c8,#1e3a2c);--campus:light-dark(#ebeef5,#1a2843);
+--road:light-dark(#ffffff,#2d3c5c);--roadedge:light-dark(#cfcabf,#0b1425);--path:light-dark(#bdb7aa,#41537a);
+--line:light-dark(#e2e5ec,#24324d);--sel:#00a1e0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
@@ -140,6 +141,8 @@ function select(code,fly,keepList){sel=code;const p=ROWS.find(r=>r.code===code);
   if(!keepList)render();history.replaceState(null,'','#'+code.toLowerCase());
   const li=listEl.querySelector(`li[data-c="${CSS.escape(code)}"]`);if(li){listEl.querySelectorAll('li.on').forEach(x=>x.classList.remove('on'));li.classList.add('on');li.scrollIntoView({block:'nearest'})}}
 function restyle(){C=color();for(const[g,fn]of layers)g.setStyle(fn)}
+new MutationObserver(restyle).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',restyle);
 (async()=>{
   const res=await fetch('data.json');const rd=res.body.getReader();let got=0,parts=[];
   for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;load.textContent='Loading campus map… '+(got/1e6).toFixed(1)+' MB';}
